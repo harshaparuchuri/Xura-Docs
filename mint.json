@@ -1,0 +1,150 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Xura",
+  "logo": {
+    "light": "/images/logo-light.svg",
+    "dark": "/images/logo-dark.svg",
+    "href": "https://xuralabs.com"
+  },
+  "favicon": "/images/favicon.png",
+  "colors": {
+    "primary": "#10b981",
+    "light": "#34d399",
+    "dark": "#059669",
+    "anchors": { "from": "#10b981", "to": "#059669" }
+  },
+  "topbarLinks": [
+    { "name": "Support", "url": "mailto:support@xuralabs.com" }
+  ],
+  "topbarCtaButton": {
+    "name": "Open Xura",
+    "url": "https://app.xuralabs.com"
+  },
+  "primaryTab": { "name": "Documentation" },
+  "tabs": [
+    { "name": "API reference", "url": "reference" }
+  ],
+  "anchors": [
+    { "name": "Community", "icon": "slack", "url": "https://xuralabs.com/community" },
+    { "name": "Changelog", "icon": "clock", "url": "changelog" }
+  ],
+  "navigation": [
+    {
+      "group": "Introduction",
+      "pages": [
+        "introduction/welcome",
+        "introduction/what-is-xura",
+        "introduction/quickstart",
+        "introduction/core-concepts"
+      ]
+    },
+    {
+      "group": "Getting started",
+      "pages": [
+        "getting-started/signup-onboarding",
+        "getting-started/connecting-data",
+        "getting-started/hubspot",
+        "getting-started/upload-files",
+        "getting-started/priorities",
+        "getting-started/api-key"
+      ]
+    },
+    {
+      "group": "AI Studio",
+      "pages": [
+        "ai-studio/overview",
+        "ai-studio/data-sources",
+        "ai-studio/governance",
+        "ai-studio/entities-relationships",
+        "ai-studio/llm-configuration",
+        "ai-studio/tools",
+        "ai-studio/skills",
+        "ai-studio/mcps"
+      ]
+    },
+    {
+      "group": "Flows",
+      "pages": [
+        "flows/what-are-flows",
+        "flows/run-from-prompt",
+        "flows/save-as-flow",
+        "flows/plan-from-description",
+        "flows/editing-nodes",
+        "flows/four-stages",
+        "flows/approval-gate",
+        "flows/run-history",
+        "flows/cost-performance"
+      ]
+    },
+    {
+      "group": "Dashboards",
+      "pages": [
+        "dashboards/ask-xura",
+        "dashboards/building-dashboards",
+        "dashboards/saving-sharing",
+        "dashboards/refining-blocks"
+      ]
+    },
+    {
+      "group": "Signals",
+      "pages": [
+        "signals/overview",
+        "signals/competitors-sources",
+        "signals/research-window",
+        "signals/cost-controls"
+      ]
+    },
+    {
+      "group": "Agents",
+      "pages": [
+        "agents/creating-an-agent",
+        "agents/skills-tools-mcps",
+        "agents/running-from-a-flow"
+      ]
+    },
+    {
+      "group": "Integrations",
+      "pages": [
+        "integrations/gmail",
+        "integrations/hubspot",
+        "integrations/jira-asana-notion-linear-monday",
+        "integrations/mcp-servers",
+        "integrations/whatsapp"
+      ]
+    },
+    {
+      "group": "Tasks",
+      "pages": [
+        "tasks/tasks-page",
+        "tasks/ai-generated-tasks"
+      ]
+    },
+    {
+      "group": "Settings",
+      "pages": [
+        "settings/profile",
+        "settings/company-competitors",
+        "settings/llm-configuration",
+        "settings/activity-log",
+        "settings/admin"
+      ]
+    },
+    {
+      "group": "Reference",
+      "pages": [
+        "reference/api-keys",
+        "reference/models",
+        "reference/cost-breakdown",
+        "reference/troubleshooting",
+        "reference/faq"
+      ]
+    },
+    {
+      "group": "Changelog",
+      "pages": ["changelog"]
+    }
+  ],
+  "footerSocials": {
+    "website": "https://xuralabs.com"
+  }
+}

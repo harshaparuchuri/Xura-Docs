@@ -1,0 +1,29 @@
+---
+title: "Tasks page"
+description: "Your inbox for action items across Xura."
+---
+
+The Tasks page collects every action item — manual and AI-generated — in one place.
+
+## Where tasks come from
+
+- **Manual** — created via the "New task" button.
+- **Workflow** — every action node in a completed Flow run creates a task.
+- **Recommendation** — accepting a market signal or metric alert creates a task.
+- **Chat / WhatsApp** — asking Xura to "remind me to X" creates a task.
+
+## Fields
+
+- **Title** — the action.
+- **Priority** — high / medium / low.
+- **Status** — open / done.
+- **Source** — where the task came from (with a badge).
+- **Due date** — optional.
+
+## Filtering
+
+Search + status filter (Active / Completed). Sort by priority, source, or date created.
+
+## Persistence
+
+Server-backed per-user JSON, mirrored to localStorage for fast reads. Cross-device — mobile and desktop see the same list.
